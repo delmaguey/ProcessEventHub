@@ -1,0 +1,5043 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 167,
+    "totalVersionDriftInstances": 0,
+    "targetFramework": "net10.0",
+    "packages": [
+      {
+        "name": "Azure.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.53.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.53.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Azure.Core.Amqp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.3.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Azure.Messaging.EventHubs",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.12.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.12.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Azure.Storage.Blobs",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "12.26.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "12.26.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Azure.Storage.Common",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "12.25.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "12.25.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNet.WebApi.Client",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.2.8",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.2.8",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Authentication.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Authentication.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Authorization",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Authorization.Policy",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Hosting.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Hosting.Server.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Http",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Http.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Http.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Http.Features",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.JsonPatch",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Mvc.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Mvc.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Mvc.Formatters.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Mvc.WebApiCompatShim",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.ResponseCaching.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Routing",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Routing.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.WebUtilities",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.Amqp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.7.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.7.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.Cosmos",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.64.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.64.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.Functions.Analyzers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.WebJobs",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.0.44",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.0.44",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.WebJobs.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.0.44",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.0.44",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.WebJobs.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.0.6",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.0.6",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.WebJobs.Extensions.EventHubs",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.5.5",
+        "isCompatible": true,
+        "description": "La funcionalidad del paquete NuGet se incluye con la referencia del marco",
+        "versions": [
+          {
+            "version": "6.5.5",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.WebJobs.Extensions.Http",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.WebJobs.Host.Storage",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.0.14",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.0.14",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Bcl.AsyncInterfaces",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Bcl.HashCode",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CSharp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.DotNet.PlatformAbstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Azure",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.14.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.14.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Binder",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.FileExtensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyInjection",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Diagnostics.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileProviders.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileProviders.Physical",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileSystemGlobbing",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Hosting",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Hosting.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging.Configuration",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.ObjectPool",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Options",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Identity.Client",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.83.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.83.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Identity.Client.Extensions.Msal",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.83.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.83.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.14.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.14.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Net.Http.Headers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NET.Sdk.Functions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.6.0",
+        "isCompatible": true,
+        "description": "Needs to be replaced with Replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http=3.3.0;Microsoft.Azure.Functions.Worker.Sdk=2.1.0;Microsoft.Azure.Functions.Worker=2.52.0",
+        "versions": [
+          {
+            "version": "4.6.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NETCore.Platforms",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NETCore.Targets",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Win32.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Win32.SystemEvents",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "ncrontab.signed",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "NETStandard.Library",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.6.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.6.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Newtonsoft.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "13.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "13.0.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Newtonsoft.Json.Bson",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.IO.Compression",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.Net.Http",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.Security.Cryptography.Apple",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.AppContext",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Buffers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ClientModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.10.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.10.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Collections",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Collections.Concurrent",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Collections.Immutable",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.7.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.7.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ComponentModel.Annotations",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.4.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.4.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Configuration.ConfigurationManager",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Console",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.Debug",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.DiagnosticSource",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.Tools",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.TraceSource",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.Tracing",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Drawing.Common",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Dynamic.Runtime",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.11",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.11",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Globalization",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Globalization.Calendars",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Globalization.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Compression",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Compression.ZipFile",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.FileSystem",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.FileSystem.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Hashing",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Pipelines",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Linq",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Linq.Expressions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Memory",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.5",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.5",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Memory.Data",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Net.Http",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.4",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Net.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Net.Sockets",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Numerics.Vectors",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ObjectModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Emit",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Emit.ILGeneration",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Emit.Lightweight",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.TypeExtensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.7.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.7.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Resources.ResourceManager",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.CompilerServices.Unsafe",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Handles",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.InteropServices",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.InteropServices.RuntimeInformation",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Loader",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Numerics",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.AccessControl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Algorithms",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Cng",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Csp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Encoding",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.ProtectedData",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.X509Certificates",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Permissions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encoding",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encoding.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encodings.Web",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.3",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.RegularExpressions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks.Dataflow",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.8.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.8.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.4",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Timer",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ValueTuple",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Windows.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Xml.ReaderWriter",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Xml.XDocument",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "WindowsAzure.Storage",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.3.1",
+            "projects": [
+              "ProcessEventHub"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "ProcessEventHub",
+      "path": "ProcessEventHub/ProcessEventHub.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net9.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "Azure.Core",
+            "version": "1.53.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core"
+            ]
+          },
+          {
+            "name": "Azure.Core.Amqp",
+            "version": "1.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Azure.Messaging.EventHubs \u003E Azure.Core.Amqp"
+            ]
+          },
+          {
+            "name": "Azure.Messaging.EventHubs",
+            "version": "5.12.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Azure.Messaging.EventHubs"
+            ]
+          },
+          {
+            "name": "Azure.Storage.Blobs",
+            "version": "12.26.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Azure.Storage.Blobs"
+            ]
+          },
+          {
+            "name": "Azure.Storage.Common",
+            "version": "12.25.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Azure.Storage.Blobs \u003E Azure.Storage.Common"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNet.WebApi.Client",
+            "version": "5.2.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNet.WebApi.Client"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authentication.Abstractions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.Authentication.Core \u003E Microsoft.AspNetCore.Authentication.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authentication.Core",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.Authentication.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authorization",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.Authorization.Policy \u003E Microsoft.AspNetCore.Authorization"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authorization.Policy",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.Authorization.Policy"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Hosting.Abstractions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.Hosting.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Hosting.Server.Abstractions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.Hosting.Abstractions \u003E Microsoft.AspNetCore.Hosting.Server.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Http",
+            "version": "2.2.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Http"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Http.Abstractions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Http \u003E Microsoft.AspNetCore.Http.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Http.Extensions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Routing \u003E Microsoft.AspNetCore.Http.Extensions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Http.Features",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Http \u003E Microsoft.AspNetCore.Http.Abstractions \u003E Microsoft.AspNetCore.Http.Features"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.JsonPatch",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.JsonPatch"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Mvc.Abstractions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.Mvc.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Mvc.Core",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Mvc.Formatters.Json",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Mvc.WebApiCompatShim",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.WebApiCompatShim"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.ResponseCaching.Abstractions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.AspNetCore.ResponseCaching.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Routing",
+            "version": "2.2.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Routing"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Routing.Abstractions",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Routing \u003E Microsoft.AspNetCore.Routing.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.WebUtilities",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Http \u003E Microsoft.AspNetCore.WebUtilities"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.Amqp",
+            "version": "2.7.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Azure.Messaging.EventHubs \u003E Microsoft.Azure.Amqp"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.Cosmos",
+            "version": "3.64.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "ProcessEventHub/ProcessEventHub.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.Azure.Functions.Analyzers",
+            "version": "1.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.Functions.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.WebJobs",
+            "version": "3.0.44",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.WebJobs.Core",
+            "version": "3.0.44",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Azure.WebJobs.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.WebJobs.Extensions",
+            "version": "3.0.6",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.WebJobs.Extensions.EventHubs",
+            "version": "6.5.5",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "ProcessEventHub/ProcessEventHub.csproj"
+              }
+            ],
+            "description": "La funcionalidad del paquete NuGet se incluye con la referencia del marco",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.Azure.WebJobs.Extensions.Http",
+            "version": "3.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.WebJobs.Host.Storage",
+            "version": "3.0.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage"
+            ]
+          },
+          {
+            "name": "Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator",
+            "version": "4.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator"
+            ]
+          },
+          {
+            "name": "Microsoft.Bcl.AsyncInterfaces",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Microsoft.Bcl.AsyncInterfaces"
+            ]
+          },
+          {
+            "name": "Microsoft.Bcl.HashCode",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Microsoft.Bcl.HashCode"
+            ]
+          },
+          {
+            "name": "Microsoft.CSharp",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.JsonPatch \u003E Microsoft.CSharp"
+            ]
+          },
+          {
+            "name": "Microsoft.DotNet.PlatformAbstractions",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.Extensions.DependencyModel \u003E Microsoft.DotNet.PlatformAbstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Azure",
+            "version": "1.14.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Extensions.Azure"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Configuration"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Abstractions",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Extensions.Configuration.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Binder",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Extensions.Azure \u003E Microsoft.Extensions.Configuration.Binder"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Configuration.EnvironmentVariables"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.FileExtensions",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Json",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Configuration.Json"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Hosting \u003E Microsoft.Extensions.DependencyInjection"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Extensions.Hosting.Abstractions \u003E Microsoft.Extensions.DependencyInjection.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyModel",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.Extensions.DependencyModel"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Diagnostics.Abstractions",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Extensions.Hosting.Abstractions \u003E Microsoft.Extensions.Diagnostics.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Abstractions",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Extensions.Hosting.Abstractions \u003E Microsoft.Extensions.FileProviders.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Physical",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Hosting \u003E Microsoft.Extensions.FileProviders.Physical"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileSystemGlobbing",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Hosting \u003E Microsoft.Extensions.FileProviders.Physical \u003E Microsoft.Extensions.FileSystemGlobbing"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Hosting",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Hosting"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Hosting.Abstractions",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Extensions.Hosting.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging.Abstractions",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Logging.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging.Configuration",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Logging.Configuration"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.ObjectPool",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Http \u003E Microsoft.Extensions.ObjectPool"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Options",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Logging \u003E Microsoft.Extensions.Options"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+            "version": "2.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Extensions.Logging.Configuration \u003E Microsoft.Extensions.Options.ConfigurationExtensions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Primitives",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Extensions.Configuration.Abstractions \u003E Microsoft.Extensions.Primitives"
+            ]
+          },
+          {
+            "name": "Microsoft.Identity.Client",
+            "version": "4.83.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Identity.Client"
+            ]
+          },
+          {
+            "name": "Microsoft.Identity.Client.Extensions.Msal",
+            "version": "4.83.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Identity.Client.Extensions.Msal"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Abstractions",
+            "version": "8.14.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E Microsoft.Identity.Client \u003E Microsoft.IdentityModel.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Net.Http.Headers",
+            "version": "2.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Http \u003E Microsoft.Net.Http.Headers"
+            ]
+          },
+          {
+            "name": "Microsoft.NET.Sdk.Functions",
+            "version": "4.6.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "ProcessEventHub/ProcessEventHub.csproj"
+              }
+            ],
+            "description": "Needs to be replaced with Replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http=3.3.0;Microsoft.Azure.Functions.Worker.Sdk=2.1.0;Microsoft.Azure.Functions.Worker=2.52.0",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.NETCore.Platforms",
+            "version": "1.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E Microsoft.NETCore.Platforms"
+            ]
+          },
+          {
+            "name": "Microsoft.NETCore.Targets",
+            "version": "1.1.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Collections \u003E Microsoft.NETCore.Targets"
+            ]
+          },
+          {
+            "name": "Microsoft.Win32.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E Microsoft.Win32.Primitives"
+            ]
+          },
+          {
+            "name": "Microsoft.Win32.SystemEvents",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Configuration.ConfigurationManager \u003E System.Security.Permissions \u003E System.Windows.Extensions \u003E System.Drawing.Common \u003E Microsoft.Win32.SystemEvents"
+            ]
+          },
+          {
+            "name": "ncrontab.signed",
+            "version": "3.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E ncrontab.signed"
+            ]
+          },
+          {
+            "name": "NETStandard.Library",
+            "version": "1.6.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library"
+            ]
+          },
+          {
+            "name": "Newtonsoft.Json",
+            "version": "13.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Newtonsoft.Json"
+            ]
+          },
+          {
+            "name": "Newtonsoft.Json.Bson",
+            "version": "1.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNet.WebApi.Client \u003E Newtonsoft.Json.Bson"
+            ]
+          },
+          {
+            "name": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.native.System",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System"
+            ]
+          },
+          {
+            "name": "runtime.native.System.IO.Compression",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.IO.Compression \u003E runtime.native.System.IO.Compression"
+            ]
+          },
+          {
+            "name": "runtime.native.System.Net.Http",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Net.Http"
+            ]
+          },
+          {
+            "name": "runtime.native.System.Security.Cryptography.Apple",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Algorithms \u003E runtime.native.System.Security.Cryptography.Apple"
+            ]
+          },
+          {
+            "name": "runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Algorithms \u003E runtime.native.System.Security.Cryptography.Apple \u003E runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple"
+            ]
+          },
+          {
+            "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "System.AppContext",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.AppContext"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.ClientModel",
+            "version": "1.10.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E System.ClientModel"
+            ]
+          },
+          {
+            "name": "System.Collections",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Collections"
+            ]
+          },
+          {
+            "name": "System.Collections.Concurrent",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Encoding \u003E System.Collections.Concurrent"
+            ]
+          },
+          {
+            "name": "System.Collections.Immutable",
+            "version": "1.7.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Collections.Immutable"
+            ]
+          },
+          {
+            "name": "System.ComponentModel.Annotations",
+            "version": "4.4.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Azure.WebJobs.Core \u003E System.ComponentModel.Annotations"
+            ]
+          },
+          {
+            "name": "System.Configuration.ConfigurationManager",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Configuration.ConfigurationManager"
+            ]
+          },
+          {
+            "name": "System.Console",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Console"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.Debug",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Diagnostics.Debug"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.DiagnosticSource",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Diagnostics.DiagnosticSource"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.Tools",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Diagnostics.Tools"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.TraceSource",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E Microsoft.Azure.WebJobs.Core \u003E System.Diagnostics.TraceSource"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.Tracing",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Diagnostics.Tracing"
+            ]
+          },
+          {
+            "name": "System.Drawing.Common",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Configuration.ConfigurationManager \u003E System.Security.Permissions \u003E System.Windows.Extensions \u003E System.Drawing.Common"
+            ]
+          },
+          {
+            "name": "System.Dynamic.Runtime",
+            "version": "4.0.11",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions.Http \u003E Microsoft.AspNetCore.Mvc.Formatters.Json \u003E Microsoft.AspNetCore.Mvc.Core \u003E Microsoft.Extensions.DependencyModel \u003E System.Dynamic.Runtime"
+            ]
+          },
+          {
+            "name": "System.Globalization",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Globalization"
+            ]
+          },
+          {
+            "name": "System.Globalization.Calendars",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.X509Certificates \u003E System.Globalization.Calendars"
+            ]
+          },
+          {
+            "name": "System.Globalization.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Globalization.Extensions"
+            ]
+          },
+          {
+            "name": "System.IO",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.IO"
+            ]
+          },
+          {
+            "name": "System.IO.Compression",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.IO.Compression"
+            ]
+          },
+          {
+            "name": "System.IO.Compression.ZipFile",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.IO.Compression.ZipFile"
+            ]
+          },
+          {
+            "name": "System.IO.FileSystem",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.IO.FileSystem"
+            ]
+          },
+          {
+            "name": "System.IO.FileSystem.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.IO.FileSystem \u003E System.IO.FileSystem.Primitives"
+            ]
+          },
+          {
+            "name": "System.IO.Hashing",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Azure.Storage.Blobs \u003E Azure.Storage.Common \u003E System.IO.Hashing"
+            ]
+          },
+          {
+            "name": "System.IO.Pipelines",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E System.Text.Json \u003E System.IO.Pipelines"
+            ]
+          },
+          {
+            "name": "System.Linq",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Encoding \u003E System.Linq"
+            ]
+          },
+          {
+            "name": "System.Linq.Expressions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Linq.Expressions"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.5",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Memory.Data",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E System.Memory.Data"
+            ]
+          },
+          {
+            "name": "System.Net.Http",
+            "version": "4.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http"
+            ]
+          },
+          {
+            "name": "System.Net.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Net.Primitives"
+            ]
+          },
+          {
+            "name": "System.Net.Sockets",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Net.Sockets"
+            ]
+          },
+          {
+            "name": "System.Numerics.Vectors",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Numerics.Vectors"
+            ]
+          },
+          {
+            "name": "System.ObjectModel",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.ObjectModel"
+            ]
+          },
+          {
+            "name": "System.Reflection",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator \u003E System.Runtime.Loader \u003E System.Reflection"
+            ]
+          },
+          {
+            "name": "System.Reflection.Emit",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Linq.Expressions \u003E System.Reflection.Emit"
+            ]
+          },
+          {
+            "name": "System.Reflection.Emit.ILGeneration",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Linq.Expressions \u003E System.Reflection.Emit.ILGeneration"
+            ]
+          },
+          {
+            "name": "System.Reflection.Emit.Lightweight",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Linq.Expressions \u003E System.Reflection.Emit.Lightweight"
+            ]
+          },
+          {
+            "name": "System.Reflection.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Reflection.Extensions"
+            ]
+          },
+          {
+            "name": "System.Reflection.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Runtime.InteropServices \u003E System.Reflection.Primitives"
+            ]
+          },
+          {
+            "name": "System.Reflection.TypeExtensions",
+            "version": "4.7.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Azure.Messaging.EventHubs \u003E System.Reflection.TypeExtensions"
+            ]
+          },
+          {
+            "name": "System.Resources.ResourceManager",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Resources.ResourceManager"
+            ]
+          },
+          {
+            "name": "System.Runtime",
+            "version": "4.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Runtime"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.Runtime.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Runtime.Extensions"
+            ]
+          },
+          {
+            "name": "System.Runtime.Handles",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Runtime.Handles"
+            ]
+          },
+          {
+            "name": "System.Runtime.InteropServices",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Runtime.InteropServices"
+            ]
+          },
+          {
+            "name": "System.Runtime.InteropServices.RuntimeInformation",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Runtime.InteropServices.RuntimeInformation"
+            ]
+          },
+          {
+            "name": "System.Runtime.Loader",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator \u003E System.Runtime.Loader"
+            ]
+          },
+          {
+            "name": "System.Runtime.Numerics",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Algorithms \u003E System.Runtime.Numerics"
+            ]
+          },
+          {
+            "name": "System.Security.AccessControl",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Configuration.ConfigurationManager \u003E System.Security.Permissions \u003E System.Security.AccessControl"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Algorithms",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Algorithms"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Cng",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.X509Certificates \u003E System.Security.Cryptography.Cng"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Csp",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.X509Certificates \u003E System.Security.Cryptography.Csp"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Encoding",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Encoding"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.OpenSsl",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.Primitives"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.ProtectedData",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Configuration.ConfigurationManager \u003E System.Security.Cryptography.ProtectedData"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.X509Certificates",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Security.Cryptography.X509Certificates"
+            ]
+          },
+          {
+            "name": "System.Security.Permissions",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Configuration.ConfigurationManager \u003E System.Security.Permissions"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Text.Encoding"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Text.Encoding.Extensions"
+            ]
+          },
+          {
+            "name": "System.Text.Encodings.Web",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Text.Encodings.Web"
+            ]
+          },
+          {
+            "name": "System.Text.Json",
+            "version": "10.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E Azure.Core \u003E System.Text.Json"
+            ]
+          },
+          {
+            "name": "System.Text.RegularExpressions",
+            "version": "4.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Text.RegularExpressions"
+            ]
+          },
+          {
+            "name": "System.Threading",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Threading"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E System.Net.Http \u003E System.Threading.Tasks"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks.Dataflow",
+            "version": "4.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.WebJobs.Extensions.EventHubs \u003E Microsoft.Azure.WebJobs \u003E System.Threading.Tasks.Dataflow"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks.Extensions",
+            "version": "4.5.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Threading.Tasks.Extensions"
+            ]
+          },
+          {
+            "name": "System.Threading.Timer",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Threading.Timer"
+            ]
+          },
+          {
+            "name": "System.ValueTuple",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.ValueTuple"
+            ]
+          },
+          {
+            "name": "System.Windows.Extensions",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Azure.Cosmos \u003E System.Configuration.ConfigurationManager \u003E System.Security.Permissions \u003E System.Windows.Extensions"
+            ]
+          },
+          {
+            "name": "System.Xml.ReaderWriter",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Xml.ReaderWriter"
+            ]
+          },
+          {
+            "name": "System.Xml.XDocument",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage \u003E NETStandard.Library \u003E System.Xml.XDocument"
+            ]
+          },
+          {
+            "name": "WindowsAzure.Storage",
+            "version": "9.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Sdk.Functions \u003E Microsoft.Azure.WebJobs.Extensions \u003E Microsoft.Azure.WebJobs.Host.Storage \u003E WindowsAzure.Storage"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}

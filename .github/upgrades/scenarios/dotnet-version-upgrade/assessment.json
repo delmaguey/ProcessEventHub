@@ -1,0 +1,252 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-04T23:35:14.897415Z",
+  "analysisEndTime": "2026-12-04T23:35:15.702551Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 5,
+      "incidents": 5,
+      "effort": 7
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 3,
+        "Optional": 0,
+        "Potential": 2,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 2,
+        "Project": 1,
+        "Api": 1,
+        "AzureFunctionsUpgrade": 1
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "ProcessEventHub/ProcessEventHub.csproj",
+      "startingProject": true,
+      "issues": 5,
+      "storyPoints": 7,
+      "properties": {
+        "appName": "ProcessEventHub",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 2,
+        "numberOfCodeFiles": 2,
+        "linesTotal": 94,
+        "linesOfCode": 94,
+        "totalApiScanned": 114,
+        "minLinesOfCodeToChange": 1,
+        "maxLinesOfCodeToChange": 1
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "edd71fd7-4150-49e3-830d-b2dba6d20275",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ProcessEventHub/ProcessEventHub.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.NET.Sdk.Functions, 4.6.0\n\nRecomendaci\u00F3n:\n\nRemove Microsoft.NET.Sdk.Functions, and replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http 3.3.0,\nMicrosoft.Azure.Functions.Worker.Sdk 2.1.0,\nMicrosoft.Azure.Functions.Worker 2.52.0",
+              "protected": "Microsoft.NET.Sdk.Functions, 4.6.0\n\nRecomendaci\u00F3n:\n\nRemove Microsoft.NET.Sdk.Functions, and replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http 3.3.0,\nMicrosoft.Azure.Functions.Worker.Sdk 2.1.0,\nMicrosoft.Azure.Functions.Worker 2.52.0"
+            },
+            "kind": "File",
+            "path": "ProcessEventHub/ProcessEventHub.csproj",
+            "snippet": "Microsoft.NET.Sdk.Functions, 4.6.0\n\nRecomendaci\u00F3n:\n\nRemove Microsoft.NET.Sdk.Functions, and replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http 3.3.0,\nMicrosoft.Azure.Functions.Worker.Sdk 2.1.0,\nMicrosoft.Azure.Functions.Worker 2.52.0",
+            "protectedSnippet": "Microsoft.NET.Sdk.Functions, 4.6.0\n\nRecomendaci\u00F3n:\n\nRemove Microsoft.NET.Sdk.Functions, and replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http 3.3.0,\nMicrosoft.Azure.Functions.Worker.Sdk 2.1.0,\nMicrosoft.Azure.Functions.Worker 2.52.0",
+            "label": "Microsoft.NET.Sdk.Functions 4.6.0",
+            "properties": {
+              "PackageId": "Microsoft.NET.Sdk.Functions",
+              "PackageVersion": "4.6.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": "Replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http=3.3.0;Microsoft.Azure.Functions.Worker.Sdk=2.1.0;Microsoft.Azure.Functions.Worker=2.52.0"
+            }
+          }
+        },
+        {
+          "incidentId": "88ed27de-878b-4077-816b-b51b92fab237",
+          "ruleId": "Project.0002",
+          "projectPath": "ProcessEventHub/ProcessEventHub.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Marco de destino actual: net9.0\nMarco de destino recomendado: net10.0",
+              "protected": "Marco de destino actual: net9.0\nMarco de destino recomendado: net10.0"
+            },
+            "kind": "File",
+            "path": "ProcessEventHub/ProcessEventHub.csproj",
+            "snippet": "Marco de destino actual: net9.0\nMarco de destino recomendado: net10.0",
+            "protectedSnippet": "Marco de destino actual: net9.0\nMarco de destino recomendado: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "939e7854-25c2-4d79-8816-734e92bce557",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Memory.Data, 8.0.0. Add package reference to System.Memory.Data, 8.0.0",
+          "projectPath": "ProcessEventHub/ProcessEventHub.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "string messageBody = Encoding.UTF8.GetString(eventData.EventBody);",
+              "protected": "T:System.BinaryData"
+            },
+            "kind": "File",
+            "path": "ProcessEventHub/ProcessMessage.cs",
+            "snippet": "string messageBody = Encoding.UTF8.GetString(eventData.EventBody);",
+            "protectedSnippet": "T:System.BinaryData",
+            "label": "T:System.BinaryData",
+            "properties": {
+              "PackageId": "System.Memory.Data",
+              "PackageNewVersion": "8.0.0",
+              "CharCount": "3500"
+            },
+            "line": 35,
+            "column": 28
+          }
+        },
+        {
+          "incidentId": "e51db3f4-6834-4760-b2a7-02f6304572fb",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ProcessEventHub/ProcessEventHub.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Azure.WebJobs.Extensions.EventHubs, 6.5.5\n\nRecomendaci\u00F3n:\n\nFuncionalidad de paquete incluida con la nueva referencia de marco",
+              "protected": "Microsoft.Azure.WebJobs.Extensions.EventHubs, 6.5.5\n\nRecomendaci\u00F3n:\n\nFuncionalidad de paquete incluida con la nueva referencia de marco"
+            },
+            "kind": "File",
+            "path": "ProcessEventHub/ProcessEventHub.csproj",
+            "snippet": "Microsoft.Azure.WebJobs.Extensions.EventHubs, 6.5.5\n\nRecomendaci\u00F3n:\n\nFuncionalidad de paquete incluida con la nueva referencia de marco",
+            "protectedSnippet": "Microsoft.Azure.WebJobs.Extensions.EventHubs, 6.5.5\n\nRecomendaci\u00F3n:\n\nFuncionalidad de paquete incluida con la nueva referencia de marco",
+            "label": "Microsoft.Azure.WebJobs.Extensions.EventHubs 6.5.5",
+            "properties": {
+              "PackageId": "Microsoft.Azure.WebJobs.Extensions.EventHubs",
+              "PackageVersion": "6.5.5",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "10100a1c-71b8-4cf9-b335-82ae044cb807",
+          "ruleId": "AzureFunctionsUpgrade.0002",
+          "projectPath": "ProcessEventHub/ProcessEventHub.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "ProcessEventHub/ProcessEventHub.csproj"
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "Se recomienda actualizar el paquete NuGet para la plataforma de destino seleccionada.\n\nSe recomienda que los paquetes .NET est\u00E1ndar tengan versiones que coincidan con la versi\u00F3n de .NET de destino del proyecto.\n\nTambi\u00E9n se sabe que otros paquetes funcionan mejor para las plataformas de destino seleccionadas.",
+      "label": "Se recomienda actualizar el paquete NuGet",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "El marco de destino del proyecto deben cambiarse al nuevo marco de destino que seleccion\u00F3 para esta actualizaci\u00F3n.\n\nDurante la actualizaci\u00F3n, el marco de destino se ajustar\u00E1 a la plataforma correspondiente cuando proceda. En algunos casos, el proyecto dar\u00EDa como resultado varios marcos de destino despu\u00E9s de la actualizaci\u00F3n si usara caracter\u00EDsticas que ahora tienen sus propias plataformas en marcos de .NET modernos (windows, iOS, Android, etc.).",
+      "label": "Es necesario cambiar el marco de destino del proyecto",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Informaci\u00F3n general sobre la portabilidad de .NET Framework a .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": "SDK de proyecto .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "La API es incompatible a nivel de origen para la versi\u00F3n de .NET seleccionada: requiere cambios en el c\u00F3digo para compilarse correctamente cuando se dirige a una nueva versi\u00F3n, como eliminar API obsoletas o cambiar las firmas de los m\u00E9todos.",
+      "label": "El origen no es compatible con la versi\u00F3n de .NET seleccionada",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Cambios importantes en .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "La funcionalidad del paquete NuGet se incluye con la referencia del marco.\n\nEs necesario quitar el paquete.",
+      "label": "La funcionalidad del paquete NuGet se incluye con la referencia del marco",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "AzureFunctionsUpgrade.0002": {
+      "id": "AzureFunctionsUpgrade.0002",
+      "isFeature": true,
+      "description": "Al migrar de in-proc a aislado, habilite el uso del modelo V2 para proyectos de Azure Functions y active Application Insights.",
+      "label": "Habilite el uso del modelo V2 para proyectos de Azure Functions y active Application Insights.",
+      "severity": "Mandatory",
+      "effort": 3,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2342114",
+          "isCustom": false
+        },
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341915",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

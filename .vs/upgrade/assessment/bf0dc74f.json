@@ -1,0 +1,1680 @@
+{
+  "reportConfigHash": "bf0dc74f",
+  "createdAtUtc": "2026-12-04T23:35:15.886201Z",
+  "entries": [
+    {
+      "packageName": "Azure.Core",
+      "packageVersion": "1.53.0",
+      "insightsName": "Azure.Core",
+      "insightsCurrentVersion": "1.53.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Azure.Core.Amqp",
+      "packageVersion": "1.3.1",
+      "insightsName": "Azure.Core.Amqp",
+      "insightsCurrentVersion": "1.3.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Azure.Messaging.EventHubs",
+      "packageVersion": "5.12.2",
+      "insightsName": "Azure.Messaging.EventHubs",
+      "insightsCurrentVersion": "5.12.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Azure.Storage.Blobs",
+      "packageVersion": "12.26.0",
+      "insightsName": "Azure.Storage.Blobs",
+      "insightsCurrentVersion": "12.26.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Azure.Storage.Common",
+      "packageVersion": "12.25.0",
+      "insightsName": "Azure.Storage.Common",
+      "insightsCurrentVersion": "12.25.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNet.WebApi.Client",
+      "packageVersion": "5.2.8",
+      "insightsName": "Microsoft.AspNet.WebApi.Client",
+      "insightsCurrentVersion": "5.2.8",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Authentication.Abstractions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Authentication.Abstractions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Authentication.Core",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Authentication.Core",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Authorization",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Authorization",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Authorization.Policy",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Authorization.Policy",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Hosting.Abstractions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Hosting.Abstractions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Hosting.Server.Abstractions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Hosting.Server.Abstractions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Http",
+      "packageVersion": "2.2.2",
+      "insightsName": "Microsoft.AspNetCore.Http",
+      "insightsCurrentVersion": "2.2.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Http.Abstractions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Http.Abstractions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Http.Extensions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Http.Extensions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Http.Features",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Http.Features",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.JsonPatch",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.JsonPatch",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Mvc.Abstractions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Mvc.Abstractions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Mvc.Core",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Mvc.Core",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Mvc.Formatters.Json",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Mvc.Formatters.Json",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Mvc.WebApiCompatShim",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Mvc.WebApiCompatShim",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.ResponseCaching.Abstractions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.ResponseCaching.Abstractions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Routing",
+      "packageVersion": "2.2.2",
+      "insightsName": "Microsoft.AspNetCore.Routing",
+      "insightsCurrentVersion": "2.2.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.Routing.Abstractions",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.Routing.Abstractions",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.AspNetCore.WebUtilities",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.AspNetCore.WebUtilities",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.Amqp",
+      "packageVersion": "2.7.0",
+      "insightsName": "Microsoft.Azure.Amqp",
+      "insightsCurrentVersion": "2.7.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.Cosmos",
+      "packageVersion": "3.64.0",
+      "insightsName": "Microsoft.Azure.Cosmos",
+      "insightsCurrentVersion": "3.64.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.Functions.Analyzers",
+      "packageVersion": "1.0.0",
+      "insightsName": "Microsoft.Azure.Functions.Analyzers",
+      "insightsCurrentVersion": "1.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.WebJobs",
+      "packageVersion": "3.0.44",
+      "insightsName": "Microsoft.Azure.WebJobs",
+      "insightsCurrentVersion": "3.0.44",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.WebJobs.Core",
+      "packageVersion": "3.0.44",
+      "insightsName": "Microsoft.Azure.WebJobs.Core",
+      "insightsCurrentVersion": "3.0.44",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.WebJobs.Extensions",
+      "packageVersion": "3.0.6",
+      "insightsName": "Microsoft.Azure.WebJobs.Extensions",
+      "insightsCurrentVersion": "3.0.6",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.WebJobs.Extensions.EventHubs",
+      "packageVersion": "6.5.5",
+      "insightsName": "Microsoft.Azure.WebJobs.Extensions.EventHubs",
+      "insightsCurrentVersion": "6.5.5",
+      "insightsNewVersion": "",
+      "insightsDescription": "La funcionalidad del paquete NuGet se incluye con la referencia del marco",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "ProcessEventHub/ProcessEventHub.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.Azure.WebJobs.Extensions.Http",
+      "packageVersion": "3.2.0",
+      "insightsName": "Microsoft.Azure.WebJobs.Extensions.Http",
+      "insightsCurrentVersion": "3.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.WebJobs.Host.Storage",
+      "packageVersion": "3.0.14",
+      "insightsName": "Microsoft.Azure.WebJobs.Host.Storage",
+      "insightsCurrentVersion": "3.0.14",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator",
+      "packageVersion": "4.0.1",
+      "insightsName": "Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator",
+      "insightsCurrentVersion": "4.0.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Bcl.AsyncInterfaces",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Bcl.AsyncInterfaces",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Bcl.HashCode",
+      "packageVersion": "1.1.0",
+      "insightsName": "Microsoft.Bcl.HashCode",
+      "insightsCurrentVersion": "1.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.CSharp",
+      "packageVersion": "4.5.0",
+      "insightsName": "Microsoft.CSharp",
+      "insightsCurrentVersion": "4.5.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.DotNet.PlatformAbstractions",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.DotNet.PlatformAbstractions",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Azure",
+      "packageVersion": "1.14.0",
+      "insightsName": "Microsoft.Extensions.Azure",
+      "insightsCurrentVersion": "1.14.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Configuration",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.Abstractions",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Configuration.Abstractions",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.Binder",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Configuration.Binder",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.FileExtensions",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.Configuration.FileExtensions",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.Json",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.Configuration.Json",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.DependencyInjection",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.DependencyInjection",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.DependencyModel",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.DependencyModel",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Diagnostics.Abstractions",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Diagnostics.Abstractions",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.FileProviders.Abstractions",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.FileProviders.Abstractions",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.FileProviders.Physical",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.FileProviders.Physical",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.FileSystemGlobbing",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.FileSystemGlobbing",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Hosting",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.Hosting",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Hosting.Abstractions",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Hosting.Abstractions",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Logging",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Logging",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Logging.Abstractions",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Logging.Abstractions",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Logging.Configuration",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.Logging.Configuration",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.ObjectPool",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.Extensions.ObjectPool",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Options",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Options",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "packageVersion": "2.1.0",
+      "insightsName": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "insightsCurrentVersion": "2.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Primitives",
+      "packageVersion": "10.0.3",
+      "insightsName": "Microsoft.Extensions.Primitives",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Identity.Client",
+      "packageVersion": "4.83.1",
+      "insightsName": "Microsoft.Identity.Client",
+      "insightsCurrentVersion": "4.83.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Identity.Client.Extensions.Msal",
+      "packageVersion": "4.83.1",
+      "insightsName": "Microsoft.Identity.Client.Extensions.Msal",
+      "insightsCurrentVersion": "4.83.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.IdentityModel.Abstractions",
+      "packageVersion": "8.14.0",
+      "insightsName": "Microsoft.IdentityModel.Abstractions",
+      "insightsCurrentVersion": "8.14.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Net.Http.Headers",
+      "packageVersion": "2.2.0",
+      "insightsName": "Microsoft.Net.Http.Headers",
+      "insightsCurrentVersion": "2.2.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.NET.Sdk.Functions",
+      "packageVersion": "4.6.0",
+      "insightsName": "Microsoft.NET.Sdk.Functions",
+      "insightsCurrentVersion": "4.6.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "Needs to be replaced with Replace with new package Microsoft.Azure.Functions.Worker.Extensions.Http=3.3.0;Microsoft.Azure.Functions.Worker.Sdk=2.1.0;Microsoft.Azure.Functions.Worker=2.52.0",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "ProcessEventHub/ProcessEventHub.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.NETCore.Platforms",
+      "packageVersion": "1.1.1",
+      "insightsName": "Microsoft.NETCore.Platforms",
+      "insightsCurrentVersion": "1.1.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.NETCore.Targets",
+      "packageVersion": "1.1.3",
+      "insightsName": "Microsoft.NETCore.Targets",
+      "insightsCurrentVersion": "1.1.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Win32.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "Microsoft.Win32.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Win32.SystemEvents",
+      "packageVersion": "6.0.0",
+      "insightsName": "Microsoft.Win32.SystemEvents",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "ncrontab.signed",
+      "packageVersion": "3.3.0",
+      "insightsName": "ncrontab.signed",
+      "insightsCurrentVersion": "3.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "NETStandard.Library",
+      "packageVersion": "1.6.1",
+      "insightsName": "NETStandard.Library",
+      "insightsCurrentVersion": "1.6.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Newtonsoft.Json",
+      "packageVersion": "13.0.1",
+      "insightsName": "Newtonsoft.Json",
+      "insightsCurrentVersion": "13.0.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Newtonsoft.Json.Bson",
+      "packageVersion": "1.0.1",
+      "insightsName": "Newtonsoft.Json.Bson",
+      "insightsCurrentVersion": "1.0.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.IO.Compression",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System.IO.Compression",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.Net.Http",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System.Net.Http",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.Security.Cryptography.Apple",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System.Security.Cryptography.Apple",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.2",
+      "insightsName": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.AppContext",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.AppContext",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Buffers",
+      "packageVersion": "4.5.1",
+      "insightsName": "System.Buffers",
+      "insightsCurrentVersion": "4.5.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.ClientModel",
+      "packageVersion": "1.10.0",
+      "insightsName": "System.ClientModel",
+      "insightsCurrentVersion": "1.10.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Collections",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Collections",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Collections.Concurrent",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Collections.Concurrent",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Collections.Immutable",
+      "packageVersion": "1.7.0",
+      "insightsName": "System.Collections.Immutable",
+      "insightsCurrentVersion": "1.7.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.ComponentModel.Annotations",
+      "packageVersion": "4.4.0",
+      "insightsName": "System.ComponentModel.Annotations",
+      "insightsCurrentVersion": "4.4.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Configuration.ConfigurationManager",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Configuration.ConfigurationManager",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Console",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Console",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.Debug",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.Debug",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.DiagnosticSource",
+      "packageVersion": "10.0.3",
+      "insightsName": "System.Diagnostics.DiagnosticSource",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.Tools",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.Tools",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.TraceSource",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.TraceSource",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.Tracing",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.Tracing",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Drawing.Common",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Drawing.Common",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Dynamic.Runtime",
+      "packageVersion": "4.0.11",
+      "insightsName": "System.Dynamic.Runtime",
+      "insightsCurrentVersion": "4.0.11",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Globalization",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Globalization",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Globalization.Calendars",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Globalization.Calendars",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Globalization.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Globalization.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.Compression",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.Compression",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.Compression.ZipFile",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.Compression.ZipFile",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.FileSystem",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.FileSystem",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.FileSystem.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.FileSystem.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.Hashing",
+      "packageVersion": "8.0.0",
+      "insightsName": "System.IO.Hashing",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.Pipelines",
+      "packageVersion": "10.0.3",
+      "insightsName": "System.IO.Pipelines",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Linq",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Linq",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Linq.Expressions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Linq.Expressions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Memory",
+      "packageVersion": "4.5.5",
+      "insightsName": "System.Memory",
+      "insightsCurrentVersion": "4.5.5",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Memory.Data",
+      "packageVersion": "10.0.3",
+      "insightsName": "System.Memory.Data",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Net.Http",
+      "packageVersion": "4.3.4",
+      "insightsName": "System.Net.Http",
+      "insightsCurrentVersion": "4.3.4",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Net.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Net.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Net.Sockets",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Net.Sockets",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Numerics.Vectors",
+      "packageVersion": "4.5.0",
+      "insightsName": "System.Numerics.Vectors",
+      "insightsCurrentVersion": "4.5.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.ObjectModel",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.ObjectModel",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Emit",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Emit",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Emit.ILGeneration",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Emit.ILGeneration",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Emit.Lightweight",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Emit.Lightweight",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.TypeExtensions",
+      "packageVersion": "4.7.0",
+      "insightsName": "System.Reflection.TypeExtensions",
+      "insightsCurrentVersion": "4.7.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Resources.ResourceManager",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Resources.ResourceManager",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime",
+      "packageVersion": "4.3.1",
+      "insightsName": "System.Runtime",
+      "insightsCurrentVersion": "4.3.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.CompilerServices.Unsafe",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Runtime.CompilerServices.Unsafe",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.Handles",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.Handles",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.InteropServices",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.InteropServices",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.InteropServices.RuntimeInformation",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.InteropServices.RuntimeInformation",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.Loader",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.Loader",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.Numerics",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.Numerics",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.AccessControl",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Security.AccessControl",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Algorithms",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Algorithms",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Cng",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Cng",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Csp",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Csp",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Encoding",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Encoding",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.ProtectedData",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Security.Cryptography.ProtectedData",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.X509Certificates",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.X509Certificates",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Permissions",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Security.Permissions",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Encoding",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Text.Encoding",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Encoding.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Text.Encoding.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Encodings.Web",
+      "packageVersion": "10.0.3",
+      "insightsName": "System.Text.Encodings.Web",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Json",
+      "packageVersion": "10.0.3",
+      "insightsName": "System.Text.Json",
+      "insightsCurrentVersion": "10.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.RegularExpressions",
+      "packageVersion": "4.3.1",
+      "insightsName": "System.Text.RegularExpressions",
+      "insightsCurrentVersion": "4.3.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Threading",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Tasks",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Threading.Tasks",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Tasks.Dataflow",
+      "packageVersion": "4.8.0",
+      "insightsName": "System.Threading.Tasks.Dataflow",
+      "insightsCurrentVersion": "4.8.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Tasks.Extensions",
+      "packageVersion": "4.5.4",
+      "insightsName": "System.Threading.Tasks.Extensions",
+      "insightsCurrentVersion": "4.5.4",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Timer",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Threading.Timer",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.ValueTuple",
+      "packageVersion": "4.5.0",
+      "insightsName": "System.ValueTuple",
+      "insightsCurrentVersion": "4.5.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Windows.Extensions",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Windows.Extensions",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Xml.ReaderWriter",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Xml.ReaderWriter",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Xml.XDocument",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Xml.XDocument",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "WindowsAzure.Storage",
+      "packageVersion": "9.3.1",
+      "insightsName": "WindowsAzure.Storage",
+      "insightsCurrentVersion": "9.3.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    }
+  ]
+}
