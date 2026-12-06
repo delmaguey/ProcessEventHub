@@ -20,7 +20,13 @@ var host = new HostBuilder()
     {
         string cosmosConnectionString = context.Configuration["CosmosDbConnectionString"]
             ?? throw new InvalidOperationException("Set CosmosDbConnectionString in User Secrets or application settings.");
-        services.AddSingleton(new CosmosClient(cosmosConnectionString));
+        services.AddSingleton(new CosmosClient(cosmosConnectionString, new CosmosClientOptions
+        {
+            // The SDK transparently retries throttled (429) requests before surfacing an error.
+            MaxRetryAttemptsOnRateLimitedRequests = 5,
+            MaxRetryWaitTimeOnRateLimitedRequests = TimeSpan.FromSeconds(30),
+            RequestTimeout = TimeSpan.FromSeconds(30)
+        }));
         services.AddApplicationInsightsTelemetryWorkerService();
         services.ConfigureFunctionsApplicationInsights();
         // The App Insights provider defaults to Warning+; remove that rule so Information logs are sent.
