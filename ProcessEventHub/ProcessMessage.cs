@@ -28,12 +28,15 @@ namespace ProcessEventHub
         [Function("ProcessMessage")]
         public async Task Run([EventHubTrigger("loghub", Connection = "hubconnection")] EventData[] events)
         {
+            _logger.LogInformation("Received batch of {EventCount} event(s)", events.Length);
             var exceptions = new List<Exception>();
+            int created = 0;
 
             foreach (EventData eventData in events)
             {
                 try
                 {
+                    _logger.LogDebug("Processing event sequence {SequenceNumber}, offset {Offset}", eventData.SequenceNumber, eventData.Offset);
                     using JsonDocument records = JsonDocument.Parse(eventData.EventBody.ToString());
                     foreach (JsonElement obj in records.RootElement.GetProperty("records").EnumerateArray())
                     {
@@ -48,16 +51,27 @@ namespace ProcessEventHub
                         };
 
                         await _container.CreateItemAsync(weblog, new PartitionKey(weblog.CIp));
-                        _logger.LogInformation("Item created");
+                        created++;
+                        _logger.LogInformation("Created weblog {Id}: {Method} {Uri} -> {Status}",
+                            weblog.id, weblog.CsMethod, weblog.CsUriStem, weblog.ScStatus);
                     }
 
                     await Task.Yield();
                 }
+                catch (CosmosException e)
+                {
+                    _logger.LogError(e, "Cosmos DB error (status {StatusCode}) processing event sequence {SequenceNumber}", e.StatusCode, eventData.SequenceNumber);
+                    exceptions.Add(e);
+                }
                 catch (Exception e)
                 {
+                    _logger.LogError(e, "Failed to process event sequence {SequenceNumber}", eventData.SequenceNumber);
                     exceptions.Add(e);
                 }
             }
+
+            _logger.LogInformation("Batch complete: {Created} item(s) created, {Failed} event(s) failed of {EventCount}",
+                created, exceptions.Count, events.Length);
 
             if (exceptions.Count > 1)
                 throw new AggregateException(exceptions);
